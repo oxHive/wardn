@@ -23,10 +23,39 @@ toggleable observability (Prometheus metrics, OTel tracing, Loki logs; see
 below). No billing, no multi-org routing, no GUI: that's all deliberately
 out of scope for this repository (see `WARDN_SPECIFICATION.md`).
 
+## Installation
+
+Install the pre-built binary into `~/.local/bin`:
+
+```sh
+curl -fsSL https://get.oxhive.dev/wardn | sh
+```
+
+Or use Homebrew:
+
+```sh
+brew install oxhive/tap/wardn
+```
+
+Pre-built binaries cover Linux (x86_64, arm64) and Apple Silicon Macs. If
+`wardn` is not found after the script runs, add `~/.local/bin` to your `PATH`.
+
+The script reads `INSTALL_DIR` to change the location and `VERSION` to pin a
+release. Set them on the `sh` side of the pipe:
+
+```sh
+curl -fsSL https://get.oxhive.dev/wardn | INSTALL_DIR="$HOME/bin" VERSION=v0.1.0 sh
+```
+
+On an Intel Mac, or to build from source anywhere else, use a Rust toolchain:
+
+```sh
+cargo install --git https://github.com/oxHive/wardn --locked
+```
+
 ## Quickstart
 
 ```sh
-cargo install --path .
 wardn init --name "Acme Corp"
 ```
 
@@ -210,4 +239,4 @@ cargo clippy --all-targets --no-default-features -- -D warnings
 
 ## License
 
-AGPL-3.0 (see `WARDN_SPECIFICATION.md` Decision 1).
+AGPL-3.0-only (see `LICENSE` and `WARDN_SPECIFICATION.md` Decision 1).
