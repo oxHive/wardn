@@ -25,9 +25,16 @@ out of scope for this repository (see `WARDN_SPECIFICATION.md`).
 
 ## Installation
 
+Install the pre-built binary into `~/.local/bin`:
+
 ```sh
-curl -fsSL https://get.oxhive.dev/wardn | sh   # pre-built binary into ~/.local/bin
-brew install oxhive/tap/wardn                  # or via Homebrew
+curl -fsSL https://get.oxhive.dev/wardn | sh
+```
+
+Or use Homebrew:
+
+```sh
+brew install oxhive/tap/wardn
 ```
 
 Pre-built binaries cover Linux (x86_64, arm64) and Apple Silicon Macs. If
