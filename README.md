@@ -232,4 +232,4 @@ cargo clippy --all-targets --no-default-features -- -D warnings
 
 ## License
 
-AGPL-3.0 (see `WARDN_SPECIFICATION.md` Decision 1).
+AGPL-3.0-only (see `LICENSE` and `WARDN_SPECIFICATION.md` Decision 1).

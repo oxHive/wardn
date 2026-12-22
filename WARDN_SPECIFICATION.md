@@ -2,7 +2,7 @@
 ## Open Source Org & Access Layer for Mynd
 *Public repository: github.com/oxHive/wardn*
 *Binary name: `wardn` (deliberately shortened, not a typo)*
-*License: open source (see Decision 1 below)*
+*License: AGPL-3.0-only (see Decision 1 below)*
 
 ---
 
@@ -130,11 +130,11 @@ inefficiency to optimize away later.
 
 ## Decision 1 — License
 
-Wardn is open source. Use the same license as Mynd (AGPL-3.0) unless
-a specific reason emerges to diverge — keeping both under one license
-avoids a second license-boundary problem the way `console` required
-careful handling relative to Mynd's dashboard. Confirm before first
-publish; treat AGPL-3.0 as the default unless changed deliberately.
+Wardn is open source under `AGPL-3.0-only`, the same license as Mynd.
+Keeping both under one license avoids a second license-boundary problem
+the way `console` required careful handling relative to Mynd's dashboard.
+`Cargo.toml`, `LICENSE` and this document must agree; change all of them
+together, and only deliberately.
 
 ---
 
@@ -509,8 +509,7 @@ tracing-subscriber = "0.3"
 ## Repository and Distribution
 
 ```
-github.com/oxHive/wardn         (public, open source, AGPL-3.0
-                                  pending Decision 1's confirmation)
+github.com/oxHive/wardn         (public, open source, AGPL-3.0-only)
   Binary name: wardn
   Crate name: TBD — check crates.io availability before finalizing
               (likely "oxwarden" or similar if "wardn"/"warden" is
