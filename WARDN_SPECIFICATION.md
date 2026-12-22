@@ -1,6 +1,6 @@
 # Wardn — Specification
 ## Open Source Org & Access Layer for Mynd
-*Public repository: github.com/oxhive/warden*
+*Public repository: github.com/oxHive/wardn*
 *Binary name: `wardn` (deliberately shortened, not a typo)*
 *License: open source (see Decision 1 below)*
 
@@ -509,7 +509,7 @@ tracing-subscriber = "0.3"
 ## Repository and Distribution
 
 ```
-github.com/oxhive/warden        (public, open source, AGPL-3.0
+github.com/oxHive/wardn         (public, open source, AGPL-3.0
                                   pending Decision 1's confirmation)
   Binary name: wardn
   Crate name: TBD — check crates.io availability before finalizing
@@ -544,7 +544,7 @@ Step 9:  Test end-to-end: Mynd configured with org-layer memory,
 
 Do not build console, multi-org support, or any billing-adjacent
 feature as part of this sequence — all of that is explicitly out of
-scope for the open source `warden` repository.
+scope for the open source `wardn` repository.
 
 ---
 
